@@ -1,39 +1,33 @@
-##SST Analytics
+# SST Analytics
 
-Projeto autoral de análise de dados aplicado à Segurança e Saúde do Trabalho (SST), desenvolvido com Python.
+Projeto autoral de análise de dados aplicado à **Segurança e Saúde do Trabalho (SST)**, desenvolvido com Python.
 
-O objetivo é transformar dados de acidentes, entrega de Equipamentos de Proteção Individual (EPIs) e treinamentos em indicadores e relatórios que auxiliem no acompanhamento da gestão de SST.
+O objetivo é transformar dados de acidentes, entrega de Equipamentos de Proteção Individual (EPIs) e treinamentos em indicadores, gráficos e relatórios que auxiliem no acompanhamento da gestão de SST.
 
-#Funcionalidades
+## Funcionalidades
 
-Leitura de dados de planilhas Excel.
+- Leitura de dados de planilhas Excel.
+- Tratamento e organização dos dados com Pandas.
+- Análise de validade de treinamentos.
+- Identificação de treinamentos vencidos e próximos do vencimento.
+- Análise de entrega de EPIs por tipo e setor.
+- Análise de ocorrências por tipo e setor.
+- Geração de gráficos com Matplotlib.
+- Exportação de relatórios formatados em Excel.
+- Organização do projeto em módulos Python.
 
-Tratamento e organização dos dados com Pandas.
+## Tecnologias utilizadas
 
-Análise de validade de treinamentos.
+- **Python**
+- **Pandas**
+- **Matplotlib**
+- **OpenPyXL**
+- **Git e GitHub**
 
-Identificação de treinamentos vencidos e próximos do vencimento.
+## Estrutura do projeto
 
-Análise de entrega de EPIs por tipo e setor.
-
-Análise de ocorrências por tipo e setor.
-
-Geração de gráficos com Matplotlib.
-
-Exportação de relatórios formatados em Excel.
-
-#Tecnologias utilizadas
-
-Python
-
-Pandas
-
-Matplotlib
-
-OpenPyXL
-
-##Estrutura do projeto
-
+```text
+SST-Analytics/
 ├── dados/
 │   └── SST_Analytics_Base_Ficticia.xlsx
 ├── src/
@@ -53,41 +47,61 @@ OpenPyXL
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+```
 
-##Como executar
+## Como executar o projeto
 
-#1. Clone o repositório
+### 1. Clone o repositório
 
+```bash
 git clone https://github.com/maarcoscarvalho/SST-Analytics.git
+```
 
-#2. Acesse a pasta do projeto
+### 2. Acesse a pasta do projeto
 
+```bash
 cd SST-Analytics
+```
 
-#3. Crie um ambiente virtual
+### 3. Crie um ambiente virtual
 
+```bash
 python3 -m venv .venv
+```
 
-#4. Ative o ambiente virtual
+### 4. Ative o ambiente virtual
 
 No macOS ou Linux:
 
+```bash
 source .venv/bin/activate
+```
 
-#5. Instale as dependências
+### 5. Instale as dependências
 
+```bash
 pip install -r requirements.txt
+```
 
-#6. Execute o projeto
+### 6. Execute o projeto
 
+```bash
 python 05_visualizacao_dados.py
+```
 
-##Dados
+## Relatórios gerados
+
+O projeto gera automaticamente um arquivo Excel chamado `Relatorio_Pendencias_SST.xlsx`, contendo duas abas:
+
+- **PENDENCIAS:** treinamentos vencidos e próximos do vencimento.
+- **RESUMO:** indicadores consolidados de validade dos treinamentos.
+
+## Dados utilizados
 
 O projeto utiliza uma base de dados fictícia, criada exclusivamente para fins educacionais e de demonstração.
 
 Os dados não representam registros reais de funcionários, acidentes ou treinamentos.
 
-#Autor
+## Autor
 
-Desenvolvido como projeto autoral de aprendizado e aplicação prática de Python na análise de dados de Segurança do Trabalho.
+Projeto desenvolvido como iniciativa de aprendizado e aplicação prática de Python na análise de dados de Segurança do Trabalho.
