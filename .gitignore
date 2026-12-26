@@ -1,0 +1,19 @@
+# Ambiente virtual
+.venv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Arquivos do sistema
+.DS_Store
+
+# Configurações do VS Code
+.vscode/
+
+# Arquivos temporários
+*.log
+*.tmp
